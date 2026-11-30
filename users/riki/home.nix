@@ -32,8 +32,21 @@
 
   fonts.fontconfig = {
     enable = true;
-    defaultFonts.monospace = [ "CaskaydiaCove Nerd Font Mono" ];
-    defaultFonts.emoji = [ "Noto Color Emoji" ];
+    defaultFonts = {
+      serif = [
+        "CaskaydiaCove Nerd Font"
+        "Noto Serif CJK JP"
+      ];
+      sansSerif = [
+        "CaskaydiaCove Nerd Font"
+        "Noto Sans CJK JP"
+      ];
+      monospace = [
+        "CaskaydiaCove Nerd Font Mono"
+        "Noto Sans Mono CJK JP"
+      ];
+      emoji = [ "Noto Color Emoji" ];
+    };
   };
 
   imports = [
