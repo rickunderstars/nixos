@@ -57,7 +57,7 @@
     graphviz
 
     ####### desk env #######
-    hyprpicker
+    stable.hyprpicker
     papirus-icon-theme
     nautilus
     nautilus-open-any-terminal
