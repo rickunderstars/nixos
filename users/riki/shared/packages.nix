@@ -114,6 +114,7 @@
     proton-vpn
     (stable.bottles.override { removeWarningPopup = true; })
     video-trimmer
+    loupe
     gimp
     satty
     blender
