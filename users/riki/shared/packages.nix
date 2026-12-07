@@ -86,7 +86,7 @@
     cmake
     openjdk
     python3
-    stable.texliveFull
+    texliveFull
     rustc
     cargo
     rustfmt
@@ -130,7 +130,6 @@
     protonmail-desktop
     proton-vpn-cli
     proton-vpn
-    (stable.bottles.override { removeWarningPopup = true; })
     video-trimmer
     loupe
     gimp
