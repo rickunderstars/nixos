@@ -97,8 +97,23 @@
     typst
     tinymist
     gopls
-    # plugdata # broken, using input as temporary fix
-    inputs.nixpkgs-plugdata.legacyPackages.${pkgs.stdenv.hostPlatform.system}.plugdata # TODO: remove, temporary fix
+    # plugdata # broken, using input as temporary fix; input is wrapped to make it work with mesa
+    # TODO: remove, temporary fix
+    (
+      let
+        pinned = inputs.nixpkgs-plugdata.legacyPackages.${pkgs.stdenv.hostPlatform.system};
+      in
+      symlinkJoin {
+        name = "plugdata-wrapped";
+        paths = [ pinned.plugdata ];
+        nativeBuildInputs = [ makeWrapper ];
+        postBuild = ''
+          wrapProgram $out/bin/plugdata \
+            --prefix LD_LIBRARY_PATH : ${pinned.mesa}/lib \
+            --set LIBGL_DRIVERS_PATH ${pinned.mesa}/lib/dri
+        '';
+      }
+    )
     (pkgs.callPackage ./modules/fmod.nix { })
 
     ####### shell eye candy #######
