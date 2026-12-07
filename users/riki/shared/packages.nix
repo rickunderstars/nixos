@@ -157,8 +157,12 @@
     bitwarden-desktop
     spotify
     aseprite
-    discord
-    stable.discover-overlay
+    stable.discord
+    (pkgs.discover-overlay.overridePythonAttrs (old: {
+      dependencies = (old.dependencies or [ ]) ++ [
+        pkgs.python3Packages.pkg-resources-backport
+      ];
+    }))
     chameleos
     stable.stremio-linux-shell
     fuse
