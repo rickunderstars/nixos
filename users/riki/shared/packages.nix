@@ -1,6 +1,7 @@
 {
   pkgs,
   stable,
+  inputs,
   ...
 }:
 
@@ -95,7 +96,8 @@
     typst
     tinymist
     gopls
-    stable.plugdata
+    # plugdata # broken, using input as temporary fix
+    inputs.nixpkgs-plugdata.legacyPackages.${pkgs.stdenv.hostPlatform.system}.plugdata # TODO: remove, temporary fix
     (pkgs.callPackage ./modules/fmod.nix { })
 
     ####### shell eye candy #######

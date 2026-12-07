@@ -1,7 +1,7 @@
 {
   description = "system flake";
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
@@ -14,6 +14,8 @@
     musnix = {
       url = "github:musnix/musnix";
     };
+
+    nixpkgs-plugdata.url = "github:NixOS/nixpkgs/0849a96b0e08194e4c5a029f2a0801924dc5e5d9"; # TODO: remove, temporary fix
 
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
