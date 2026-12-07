@@ -1,25 +1,25 @@
 package main
 
 import (
-	"time"
-	"os"
-	"fmt"
-	"path/filepath"
 	"encoding/gob"
+	"fmt"
 	"math/rand"
+	"os"
+	"path/filepath"
 	"strings"
-
+	"time"
 )
 
 const (
-	WHITE             = "󱓻 "
-	BLACK             = "  "
-	CORNER            = " "
-	W                 = 80
-	H                 = 120
-	UPDATE_THRESHOLD  = 32 * time.Millisecond
-	RESET_THRESHOLD   = 8 * time.Second
-	EVOLVE_STEPS      = 8
+	WHITE            = "󱓻 "
+	BLACK            = "  "
+	CORNER           = " "
+	W                = 80
+	H                = 120
+	UPDATE_THRESHOLD = 32 * time.Millisecond
+	RESET_THRESHOLD  = 8 * time.Second
+	EVOLVE_STEPS     = 8
+	MAX_ALIVE        = W * H / 4
 )
 
 type grid [H][W]bool
@@ -51,6 +51,9 @@ func main() {
 	if time.Since(state.LastUpdate) >= UPDATE_THRESHOLD {
 		for i := 0; i < EVOLVE_STEPS; i++ {
 			evolve(state)
+		}
+		if countAlive(&state.Grid) >= MAX_ALIVE {
+			state = freshState()
 		}
 		state.LastUpdate = time.Now()
 	}
@@ -118,6 +121,17 @@ func evolve(s *State) {
 	s.Pos = Position{X: x, Y: y}
 }
 
+func countAlive(m *grid) int {
+	n := 0
+	for i := range m {
+		for j := range m[i] {
+			if m[i][j] {
+				n++
+			}
+		}
+	}
+	return n
+}
 
 func resetState(s *State) {
 	s.Grid = grid{}
