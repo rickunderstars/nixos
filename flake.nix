@@ -16,6 +16,7 @@
     };
 
     nixpkgs-plugdata.url = "github:NixOS/nixpkgs/0849a96b0e08194e4c5a029f2a0801924dc5e5d9"; # TODO: remove, temporary fix
+    nixpkgs-hyprpicker.url = "github:NixOS/nixpkgs/nixos-26.05"; # TODO: remove after ext-image-copy-capture-v1 is supported by niri
 
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";

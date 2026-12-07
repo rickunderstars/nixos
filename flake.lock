@@ -123,6 +123,22 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
+    "nixpkgs-hyprpicker": {
+      "locked": {
+        "lastModified": 1796497007,
+        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-plugdata": {
       "locked": {
         "lastModified": 1781576133,
@@ -194,6 +210,7 @@
         "home-manager": "home-manager_2",
         "musnix": "musnix",
         "nixpkgs": "nixpkgs_3",
+        "nixpkgs-hyprpicker": "nixpkgs-hyprpicker",
         "nixpkgs-plugdata": "nixpkgs-plugdata",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "zen-browser": "zen-browser"
