@@ -76,9 +76,10 @@ window#waybar.empty #window {
 }
 
 #workspaces button {
+	min-width: 0;
 	border-radius: 99px;
 	margin: 3px;
-	padding: 0px 0.4em;
+	padding: 0px 0.65em;
 	color: white;
 	transition: all 0.2s ease-in-out;
 }
@@ -86,7 +87,7 @@ window#waybar.empty #window {
 #workspaces button.active {
 	border-radius: 99px;
 	background-color: alpha(@mauve, 0.8);
-	padding: 0px 0.4em;
+	padding: 0px 0.65em;
 	margin: 3px;
 	color: black;
 }
