@@ -179,7 +179,7 @@
       ];
     }))
     chameleos
-    stable.stremio-linux-shell
+    stremio-linux-shell
     fuse
     umu-launcher
     steam-run
