@@ -140,7 +140,17 @@
     pavucontrol
     catppuccinifier-gui
     scrcpy
-    localsend
+    # localsend 1.18 broken, using temporary fix
+    (symlinkJoin {
+      name = "localsend-fixed";
+      paths = [ localsend ];
+      nativeBuildInputs = [ makeWrapper ];
+      postBuild = ''
+        rm $out/bin/localsend_app
+        makeWrapper ${localsend}/bin/localsend_app $out/bin/localsend_app \
+          --prefix LD_LIBRARY_PATH : "${localsend}/app/localsend/lib:${lib.makeLibraryPath [ zlib ]}"
+      '';
+    })
     ayugram-desktop
     whatsapp-electron
     signal-desktop
