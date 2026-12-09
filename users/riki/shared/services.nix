@@ -10,14 +10,6 @@
       extraArgs = [ ];
     };
     dunst.enable = true;
-    gnome-keyring = {
-      enable = true;
-      components = [
-        "pkcs11"
-        "secrets"
-        "ssh"
-      ];
-    };
     hypridle.enable = true;
     ssh-agent.enable = true;
     swayosd.enable = true;
