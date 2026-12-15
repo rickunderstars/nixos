@@ -66,6 +66,7 @@
     turtle
     glib
     gsettings-desktop-schemas
+    gnome-control-center
     nerd-fonts.caskaydia-cove
     noto-fonts
     noto-fonts-color-emoji
