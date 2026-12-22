@@ -7,7 +7,7 @@
     bluetooth.enable = true;
     steam-hardware.enable = true;
     uinput.enable = true;
-    xone.enable = true;
+    # xone.enable = true; # broken
   };
 
   environment.pathsToLink = [
