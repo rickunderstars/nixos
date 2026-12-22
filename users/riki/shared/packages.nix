@@ -141,17 +141,7 @@
     pavucontrol
     catppuccinifier-gui
     scrcpy
-    # localsend 1.18 broken, using temporary fix
-    (symlinkJoin {
-      name = "localsend-fixed";
-      paths = [ localsend ];
-      nativeBuildInputs = [ makeWrapper ];
-      postBuild = ''
-        rm $out/bin/localsend_app
-        makeWrapper ${localsend}/bin/localsend_app $out/bin/localsend_app \
-          --prefix LD_LIBRARY_PATH : "${localsend}/app/localsend/lib:${lib.makeLibraryPath [ zlib ]}"
-      '';
-    })
+    localsend
     ayugram-desktop
     whatsapp-electron
     signal-desktop
@@ -182,7 +172,7 @@
     bitwarden-desktop
     spotify
     aseprite
-    stable.discord
+    discord
     (pkgs.discover-overlay.overridePythonAttrs (old: {
       dependencies = (old.dependencies or [ ]) ++ [
         pkgs.python3Packages.pkg-resources-backport
