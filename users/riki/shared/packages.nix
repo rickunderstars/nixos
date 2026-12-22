@@ -132,7 +132,7 @@
     proton-vpn-cli
     proton-vpn
     video-trimmer
-    loupe
+    satty
     gimp
     satty
     blender
