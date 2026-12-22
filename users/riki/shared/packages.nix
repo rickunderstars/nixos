@@ -156,7 +156,6 @@
     whatsapp-electron
     signal-desktop
     teams-for-linux
-    godot-mono
     godot
     gdscript-formatter
     unityhub
