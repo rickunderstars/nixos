@@ -9,31 +9,33 @@
     ../shared
   ];
 
-  fileSystems."/home/riki/mnt/ssd" = {
+  fileSystems."/mnt/ssd" = {
     device = "/dev/disk/by-uuid/440bb6bb-09e3-4dd0-a481-b57921a0bf45";
     fsType = "ext4";
     options = [
       "nofail"
-      "users"
-      "exec"
+      "noatime"
+      "nosuid"
+      "nodev"
       "x-gvfs-show"
     ];
   };
 
-  fileSystems."/home/riki/mnt/hdd" = {
+  fileSystems."/mnt/hdd" = {
     device = "/dev/disk/by-uuid/c45c2cf3-4d92-4961-95e4-6f461a246cbc";
     fsType = "ext4";
     options = [
       "nofail"
-      "users"
-      "exec"
+      "noatime"
+      "nosuid"
+      "nodev"
       "x-gvfs-show"
     ];
   };
 
   systemd.tmpfiles.rules = [
-    "z /home/riki/mnt/ssd 0755 riki users -"
-    "z /home/riki/mnt/hdd 0755 riki users -"
+    "z /mnt/ssd 0755 riki users -"
+    "z /mnt/hdd 0755 riki users -"
     "z /home/riki/OneDrive 0750 riki users -"
   ];
 
@@ -69,10 +71,15 @@
     group = "users";
   };
 
+  systemd.services.jellyfin.unitConfig.RequiresMountsFor = [
+    "/mnt/ssd/media"
+    "/mnt/hdd/media"
+  ];
+
   users.users.jellyfin.extraGroups = [
     "users"
     "video"
-    "renderer"
+    "render"
   ];
 
   programs.gamescope = {

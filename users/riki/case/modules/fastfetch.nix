@@ -114,14 +114,14 @@
         {
           type = "disk";
           key = "   ├─ ssd  ";
-          folders = "/home/riki/mnt/ssd";
+          folders = "/mnt/ssd";
           format = "{size-used} / {size-total} ({size-percentage})";
           keyColor = "italic_#89b4fa";
         }
         {
           type = "disk";
           key = "   ├─ hdd  ";
-          folders = "/home/riki/mnt/hdd";
+          folders = "/mnt/hdd";
           format = "{size-used} / {size-total} ({size-percentage})";
           keyColor = "italic_#89b4fa";
         }
