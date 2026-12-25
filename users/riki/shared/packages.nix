@@ -148,7 +148,6 @@
     teams-for-linux
     godot
     gdscript-formatter
-    unityhub
     itch
     heroic
     retroarch

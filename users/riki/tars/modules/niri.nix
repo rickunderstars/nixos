@@ -62,6 +62,7 @@
         "-c"
         "mirror"
       ];
+      # Unity, to remove
       "Mod+U".spawn = [
         "fish"
         "-c"
