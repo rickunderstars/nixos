@@ -376,10 +376,11 @@
       ];
     }
 
-    # stremio
+    # jellyfin, stremio
     {
       window-rule._children = [
         { match._props.app-id = "(?i)stremio"; }
+        { match._props.app-id = "(?i)jellyfin"; }
         { default-column-width.proportion = 1.0; }
         { open-fullscreen = true; }
       ];

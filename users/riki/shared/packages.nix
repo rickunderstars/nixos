@@ -43,6 +43,7 @@
     libnotify
     mdfried
     cliamp
+    jellyfin-desktop
     feishin
     trash-cli
     pomo
