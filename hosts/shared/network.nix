@@ -1,6 +1,7 @@
 { ... }:
 
 {
+
   networking = {
     networkmanager.enable = true;
 
@@ -23,6 +24,8 @@
       ];
     };
   };
+
+  services.resolved.settings.Resolve.MulticastDNS = "no";
 
   services.avahi = {
     enable = true;
