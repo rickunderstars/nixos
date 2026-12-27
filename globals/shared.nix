@@ -2,7 +2,7 @@ rec {
   user = "riki";
   home = "/home/${user}";
 
-  terminal = "kitty";
+  terminal = "ghostty";
   fileManager = "nautilus";
   fileManagerDesktop = "org.gnome.Nautilus.desktop";
   browser = "zen-twilight";
