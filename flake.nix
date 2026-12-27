@@ -47,6 +47,8 @@
         inherit system;
         config.allowUnfree = true;
       };
+      tars-globals = import ./globals/tars.nix;
+      case-globals = import ./globals/case.nix;
     in
     {
       # nixos tars config
@@ -55,6 +57,7 @@
         specialArgs = {
           inherit inputs;
           stable = pkgs-stable;
+          globals = tars-globals;
         };
         modules = [
           ./hosts/tars/configuration.nix
@@ -71,6 +74,7 @@
                 extraSpecialArgs = {
                   stable = pkgs-stable;
                   inherit inputs;
+                  globals = tars-globals;
                 };
                 users.riki = {
                   imports = [
@@ -91,6 +95,7 @@
         specialArgs = {
           inherit inputs;
           stable = pkgs-stable;
+          globals = case-globals;
         };
         modules = [
           ./hosts/case/configuration.nix
@@ -107,6 +112,7 @@
                 extraSpecialArgs = {
                   stable = pkgs-stable;
                   inherit inputs;
+                  globals = case-globals;
                 };
                 users.riki = {
                   imports = [
