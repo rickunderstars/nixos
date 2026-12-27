@@ -1,10 +1,13 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 {
   programs.fish = {
 
     functions = {
-      mirror = "wl-mirror eDP-1 & sleep 0.5 && niri msg action fullscreen-window && niri msg action move-column-to-monitor-next && niri msg action focus-monitor-previous";
+      mirror = "wl-mirror ${globals.primary.name} & sleep 0.5 && niri msg action fullscreen-window && niri msg action move-column-to-monitor-next && niri msg action focus-monitor-previous";
       lid-is-closed = ''
         set -l lid_path /proc/acpi/button/lid/*/state
 

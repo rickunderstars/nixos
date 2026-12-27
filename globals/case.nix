@@ -1,7 +1,4 @@
-import ./shared.nix
-
-// {
-  hostname = "case";
+let
   monitors = [
     {
       name = "DP-2";
@@ -20,4 +17,10 @@ import ./shared.nix
       y = 0;
     }
   ];
+in
+import ./shared.nix
+// {
+  hostname = "case";
+  inherit monitors;
+  primary = builtins.head monitors;
 }

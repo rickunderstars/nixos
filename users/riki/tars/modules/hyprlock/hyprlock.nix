@@ -17,7 +17,7 @@
           halign = "center";
           valign = "center";
           shadow_passes = 2;
-          monitor = "eDP-1";
+          monitor = globals.primary.name;
         }
       ];
       input-field = [
@@ -36,7 +36,7 @@
           outline_thickness = 4;
           placeholder_text = "₍^. .^₎⟆";
           shadow_passes = 2;
-          monitor = "eDP-1";
+          monitor = globals.primary.name;
         }
       ];
       label = [
@@ -83,7 +83,7 @@
           font_family = "CaskaydiaCove Nerd Font Mono";
           position = "-20, -20";
           shadow_passes = 2;
-          monitor = "eDP-1";
+          monitor = globals.primary.name;
         }
         {
           text = "cmd[update:5000] battery-info";
@@ -106,7 +106,7 @@
           font_family = "CaskaydiaCove Nerd Font Mono";
           position = "20, 20";
           shadow_passes = 2;
-          monitor = "eDP-1";
+          monitor = globals.primary.name;
         }
         {
           text = "cmd[update:90] game-of-life";

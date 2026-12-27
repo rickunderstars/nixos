@@ -8,6 +8,5 @@
     ./kitty.nix
     ./hyprlock/hyprlock.nix
     ./waybar/waybar.nix
-    ./niri.nix
   ];
 }

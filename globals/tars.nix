@@ -1,7 +1,4 @@
-import ./shared.nix
-
-// {
-  hostname = "tars";
+let
   monitors = [
     {
       name = "eDP-1";
@@ -12,4 +9,10 @@ import ./shared.nix
       y = 0;
     }
   ];
+in
+import ./shared.nix
+// {
+  hostname = "tars";
+  inherit monitors;
+  primary = builtins.head monitors;
 }

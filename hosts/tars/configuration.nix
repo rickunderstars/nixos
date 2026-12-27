@@ -33,7 +33,7 @@
     package = pkgs.gamescope;
     args = [
       "-w 1920 -h 1200"
-      "-W 2880 -H 1800"
+      "-W ${toString globals.primary.width} -H ${toString globals.primary.height}"
       "--mangoapp"
       "-r 150"
       "--fullscreen"

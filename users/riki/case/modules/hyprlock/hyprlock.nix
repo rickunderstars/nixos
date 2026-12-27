@@ -17,7 +17,7 @@
           border_size = 4;
           border_color = "rgba(89b4faff) rgba(cba6f7ff) 30deg";
           shadow_passes = 2;
-          monitor = "DP-2";
+          monitor = globals.primary.name;
         }
       ];
       input-field = [
@@ -38,7 +38,7 @@
           fail_text = ">:P";
           outline_thickness = 4;
           placeholder_text = "₍^. .^₎⟆";
-          monitor = "DP-2";
+          monitor = globals.primary.name;
         }
       ];
       label = [
@@ -85,7 +85,7 @@
           font_family = "CaskaydiaCove Nerd Font Mono";
           position = "-20, -20";
           shadow_passes = 2;
-          monitor = "DP-2";
+          monitor = globals.primary.name;
         }
         {
           text = "cmd[update:90] game-of-life";
@@ -121,7 +121,7 @@
           font_family = "CaskaydiaCove Nerd Font Mono";
           position = "20, 20";
           shadow_passes = 2;
-          monitor = "DP-2";
+          monitor = globals.primary.name;
         }
       ];
     };

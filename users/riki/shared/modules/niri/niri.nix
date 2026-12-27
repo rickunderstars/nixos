@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./outputs.nix
     ./input.nix
     ./environment.nix
     ./layout.nix

@@ -85,9 +85,9 @@
 
   programs.gamescope = {
     args = [
-      "--prefer-output DP-2"
+      "--prefer-output ${globals.primary.name}"
       "-w 1920 -h 1080"
-      "-W 1920 -H 1080"
+      "-W ${toString globals.primary.width} -H ${toString globals.primary.height}"
       "-r 200"
       "--mangoapp"
       "--fullscreen"

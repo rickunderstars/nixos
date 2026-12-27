@@ -5,21 +5,6 @@
 
 {
   wayland.windowManager.niri.settings = {
-    _children = [
-      {
-        output = {
-          _args = [ "eDP-1" ];
-          mode = "2880x1800@120.001";
-          position._props = {
-            x = 1920;
-            y = 0;
-          };
-          focus-at-startup = { };
-          hot-corners.off = { };
-        };
-      }
-    ];
-
     switch-events = {
       lid-close.spawn = [
         "fish"
