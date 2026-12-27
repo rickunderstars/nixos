@@ -1,5 +1,6 @@
 {
   pkgs,
+  globals,
   ...
 }:
 
@@ -178,6 +179,10 @@
       tp = "trash-put";
       te = "trash-empty";
       tl = "trash-list";
+
+      # nixos rebuild
+      nrs = "sudo nixos-rebuild switch --flake ~/nixos-config#${globals.hostname} --show-trace";
+      nrb = "sudo nixos-rebuild boot --flake ~/nixos-config#${globals.hostname} --show-trace";
 
       # shells
       gopxl = "nix develop ~/nixos-config#gopxlDev";

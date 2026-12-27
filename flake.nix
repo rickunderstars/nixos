@@ -76,7 +76,7 @@
                   inherit inputs;
                   globals = tars-globals;
                 };
-                users.riki = {
+                users.${tars-globals.user} = {
                   imports = [
                     ./users/riki/home.nix
                     ./users/riki/tars/home.nix
@@ -114,7 +114,7 @@
                   inherit inputs;
                   globals = case-globals;
                 };
-                users.riki = {
+                users.${case-globals.user} = {
                   imports = [
                     ./users/riki/home.nix
                     ./users/riki/case/home.nix

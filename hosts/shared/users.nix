@@ -1,12 +1,13 @@
 {
   pkgs,
+  globals,
   ...
 }:
 
 {
-  users.users.riki = {
+  users.users.${globals.user} = {
     isNormalUser = true;
-    description = "riki";
+    description = globals.user;
     openssh.authorizedKeys.keys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICdoRyVI03LsqevvuNXq+fIRrqdcqACkTHB0gDwC4btj rickskimsclouds+git@proton.me"
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGvLHOn57SHTqJl8/GC3SGBJP3/Wbartww29PpOyHQ3n rickskimsclouds+git@proton.me"
@@ -34,7 +35,7 @@
   };
 
   services.getty = {
-    autologinUser = "riki";
+    autologinUser = globals.user;
     autologinOnce = true;
     greetingLine = ''
 

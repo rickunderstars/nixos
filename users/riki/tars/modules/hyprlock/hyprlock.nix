@@ -1,4 +1,7 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 {
   programs.hyprlock = {
@@ -94,7 +97,7 @@
           shadow_passes = 2;
         }
         {
-          text = "cmd[update:0] hostname";
+          text = globals.hostname;
           text_align = "center";
           halign = "left";
           valign = "bottom";

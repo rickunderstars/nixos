@@ -1,4 +1,7 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 {
   programs.ssh = {
@@ -26,14 +29,14 @@
 
       "tars" = {
         HostName = "tars.local";
-        User = "riki";
+        User = globals.user;
         IdentityFile = "~/.ssh/id_ed25519";
         IdentitiesOnly = true;
       };
 
       "case" = {
         HostName = "case.local";
-        User = "riki";
+        User = globals.user;
         IdentityFile = "~/.ssh/id_ed25519";
         IdentitiesOnly = true;
       };

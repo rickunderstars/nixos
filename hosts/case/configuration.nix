@@ -1,5 +1,6 @@
 {
   pkgs,
+  globals,
   ...
 }:
 
@@ -34,12 +35,12 @@
   };
 
   systemd.tmpfiles.rules = [
-    "z /mnt/ssd 0755 riki users -"
-    "z /mnt/hdd 0755 riki users -"
-    "z /home/riki/OneDrive 0750 riki users -"
+    "z /mnt/ssd 0755 ${globals.user} users -"
+    "z /mnt/hdd 0755 ${globals.user} users -"
+    "z ${globals.home}/OneDrive 0750 ${globals.user} users -"
   ];
 
-  networking.hostName = "case";
+  networking.hostName = globals.hostname;
 
   # Hardware-specific logic
   services.xserver.videoDrivers = [ "nvidia" ];

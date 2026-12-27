@@ -1,5 +1,6 @@
 {
   config,
+  globals,
   ...
 }:
 
@@ -27,21 +28,21 @@
       };
       codium-new-window = {
         name = "VSCodium (new window)";
-        exec = "codium --new-window %F";
+        exec = "${globals.editor} --new-window %F";
         terminal = false;
         type = "Application";
         mimeType = [ "text/plain" ];
       };
       zen-new-window = {
         name = "Zen Browser (new window)";
-        exec = "zen-twilight --new-window %U";
+        exec = "${globals.browser} --new-window %U";
         terminal = false;
         type = "Application";
         mimeType = [ "application/pdf" ];
       };
       youtube = {
         name = "YouTube";
-        exec = "zen-twilight --new-window https://www.youtube.com";
+        exec = "${globals.browser} --new-window https://www.youtube.com";
         terminal = false;
         categories = [
           "Network"
@@ -50,7 +51,7 @@
       };
       instagram = {
         name = "Instagram";
-        exec = "zen-twilight --new-window https://www.instagram.com";
+        exec = "${globals.browser} --new-window https://www.instagram.com";
         terminal = false;
         categories = [
           "Network"

@@ -1,9 +1,12 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 # rise = - ( BaseSizePt * ( (Percentage / 100) - 1 ) / 2 ) * 1024
 
 let
-  terminal = "kitty";
+  terminal = globals.terminal;
 in
 {
   programs.waybar = {

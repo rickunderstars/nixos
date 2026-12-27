@@ -1,6 +1,7 @@
 {
   pkgs,
   lib,
+  globals,
   ...
 }:
 
@@ -47,7 +48,7 @@
       enable = true;
       openFirewall = true;
       settings = {
-        MusicFolder = "/home/riki/OneDrive/media/music";
+        MusicFolder = "${globals.home}/OneDrive/media/music";
         Address = "0.0.0.0";
         EnableSharing = true;
         LyricsPriority = ".ttml,.yaml,.yml,.elrc,.srt,lyrics-plugin,embedded,.lrc,.txt";
@@ -65,6 +66,6 @@
   };
   systemd.services.navidrome.serviceConfig = {
     ProtectHome = lib.mkForce "read-only";
-    BindReadOnlyPaths = [ "/home/riki/OneDrive/media/music" ];
+    BindReadOnlyPaths = [ "${globals.home}/OneDrive/media/music" ];
   };
 }

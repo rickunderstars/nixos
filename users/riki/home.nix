@@ -2,13 +2,14 @@
   pkgs,
   config,
   inputs,
+  globals,
   ...
 }:
 
 {
   home = {
-    username = "riki";
-    homeDirectory = "/home/riki";
+    username = globals.user;
+    homeDirectory = globals.home;
 
     packages = [ ];
 

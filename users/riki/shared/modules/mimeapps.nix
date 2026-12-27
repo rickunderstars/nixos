@@ -1,9 +1,12 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 {
   xdg.mimeApps = {
     defaultApplications = {
-      "inode/directory" = [ "org.gnome.Nautilus.desktop" ];
+      "inode/directory" = [ globals.fileManagerDesktop ];
       "image/jpeg" = [ "imv-dir.desktop" ];
       "image/png" = [ "imv-dir.desktop" ];
       "image/apng" = [ "mpv.desktop" ];
@@ -41,12 +44,12 @@
       "text/x-shellscript" = [ "codium-new-window.desktop" ];
       "text/css" = [ "codium-new-window.desktop" ];
       "application/javascript" = [ "codium-new-window.desktop" ];
-      "text/html" = [ "zen-twilight.desktop" ];
-      "application/xhtml+xml" = [ "zen-twilight.desktop" ];
-      "x-scheme-handler/http" = [ "zen-twilight.desktop" ];
-      "x-scheme-handler/https" = [ "zen-twilight.desktop" ];
-      "x-scheme-handler/about" = [ "zen-twilight.desktop" ];
-      "x-scheme-handler/unknown" = [ "zen-twilight.desktop" ];
+      "text/html" = [ "${globals.browser}.desktop" ];
+      "application/xhtml+xml" = [ "${globals.browser}.desktop" ];
+      "x-scheme-handler/http" = [ "${globals.browser}.desktop" ];
+      "x-scheme-handler/https" = [ "${globals.browser}.desktop" ];
+      "x-scheme-handler/about" = [ "${globals.browser}.desktop" ];
+      "x-scheme-handler/unknown" = [ "${globals.browser}.desktop" ];
       "x-scheme-handler/mailto" = [ "proton-mail.desktop" ];
       "text/calendar" = [ "proton-mail.desktop" ];
       "x-scheme-handler/webcal" = [ "proton-mail.desktop" ];

@@ -1,5 +1,6 @@
 {
   pkgs,
+  globals,
   ...
 }:
 
@@ -9,7 +10,7 @@
     ../shared
   ];
 
-  networking.hostName = "tars";
+  networking.hostName = globals.hostname;
 
   boot.kernelParams = [ "amdgpu.dcdebugmask=0x10" ];
 

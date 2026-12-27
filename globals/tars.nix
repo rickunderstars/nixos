@@ -2,7 +2,6 @@ import ./shared.nix
 
 // {
   hostname = "tars";
-  terminal = "kitty";
   monitors = [
     {
       name = "eDP-1";

@@ -1,4 +1,7 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 {
   wayland.windowManager.niri.settings._children = [
@@ -92,10 +95,10 @@
       ];
     }
 
-    # nautilus
+    # file manager
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)nautilus"; }
+        { match._props.app-id = "(?i)${globals.fileManager}"; }
         { open-floating = true; }
         {
           default-floating-position._props = {
@@ -110,68 +113,68 @@
       ];
     }
 
-    # kitty
+    # terminal
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)kitty"; }
+        { match._props.app-id = "(?i)${globals.terminal}"; }
         { default-column-width.proportion = 0.5; }
       ];
     }
 
-    # float.kitty
+    # float.terminal
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)float.kitty"; }
+        { match._props.app-id = "(?i)float.${globals.terminal}"; }
         { open-floating = true; }
         { default-column-width.proportion = 0.3; }
         { default-window-height.proportion = 0.5; }
       ];
     }
 
-    # wifi.kitty
+    # wifi.terminal
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)wifi.kitty"; }
+        { match._props.app-id = "(?i)wifi.${globals.terminal}"; }
         { open-floating = true; }
         { default-column-width.proportion = 0.6; }
         { default-window-height.proportion = 0.6; }
       ];
     }
 
-    # bluetooth.kitty
+    # bluetooth.terminal
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)bluetooth.kitty"; }
+        { match._props.app-id = "(?i)bluetooth.${globals.terminal}"; }
         { open-floating = true; }
         { default-column-width.proportion = 0.6; }
         { default-window-height.proportion = 0.6; }
       ];
     }
 
-    # btop.kitty
+    # btop.terminal
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)btop.kitty"; }
+        { match._props.app-id = "(?i)btop.${globals.terminal}"; }
         { open-floating = true; }
         { default-column-width.proportion = 0.75; }
         { default-window-height.proportion = 0.75; }
       ];
     }
 
-    # wiremix.kitty
+    # wiremix.terminal
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)wiremix.kitty"; }
+        { match._props.app-id = "(?i)wiremix.${globals.terminal}"; }
         { open-floating = true; }
         { default-column-width.proportion = 0.6; }
         { default-window-height.proportion = 0.6; }
       ];
     }
 
-    # clock.kitty
+    # clock.terminal
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)clock.kitty"; }
+        { match._props.app-id = "(?i)clock.${globals.terminal}"; }
         { open-floating = true; }
         { default-column-width.proportion = 0.5; }
         { default-window-height.proportion = 0.5; }
@@ -198,10 +201,10 @@
       ];
     }
 
-    # zen
+    # browser
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)zen-twilight"; }
+        { match._props.app-id = "(?i)${globals.browser}"; }
         { default-column-width.proportion = 1.0; }
       ];
     }
@@ -348,10 +351,10 @@
       ];
     }
 
-    # codium
+    # editor
     {
       window-rule._children = [
-        { match._props.app-id = "(?i)codium"; }
+        { match._props.app-id = "(?i)${globals.editor}"; }
         { default-column-width.proportion = 1.0; }
         { opacity = 0.93; }
       ];

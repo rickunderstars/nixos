@@ -1,7 +1,10 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 let
-  terminal = "kitty";
+  terminal = globals.terminal;
 in
 {
   wayland.windowManager.niri.settings.binds = {
@@ -45,9 +48,9 @@ in
       "pidof hyprlock || hyprlock"
     ];
 
-    # file manager (nautilus)
+    # file manager
     "Mod+E".spawn = [
-      "nautilus"
+      globals.fileManager
       "--new-window"
     ];
 

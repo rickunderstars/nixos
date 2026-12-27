@@ -1,4 +1,7 @@
-{ ... }:
+{
+  globals,
+  ...
+}:
 
 {
   wayland.windowManager.niri.settings = {
@@ -41,7 +44,7 @@
       "Mod+W".spawn = [
         "fish"
         "-c"
-        "pidof wifitui && pkill wifitui || kitty --class=wifi.kitty -e wifitui"
+        "pidof wifitui && pkill wifitui || ${globals.terminal} --class=wifi.${globals.terminal} -e wifitui"
       ];
       "Mod+Shift+W".spawn = [
         "fish"
@@ -53,7 +56,7 @@
       "Mod+B".spawn = [
         "fish"
         "-c"
-        "pidof bluetui && pkill bluetui || kitty --class=bluetooth.kitty -e bluetui"
+        "pidof bluetui && pkill bluetui || ${globals.terminal} --class=bluetooth.${globals.terminal} -e bluetui"
       ];
 
       # mirror display
