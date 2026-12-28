@@ -46,6 +46,9 @@ let
   toggle-msg-notif = pkgs.writeShellScriptBin "toggle-msg-notif" ''
     exec ${pkgs.fish}/bin/fish ${./fish/toggle-msg-notif.fish}
   '';
+  force-input = pkgs.writeShellScriptBin "force-input" ''
+    exec ${pkgs.fish}/bin/fish ${./fish/force-input.fish} "$@"
+  '';
 
 in
 {
@@ -65,5 +68,6 @@ in
     on-lid-close
     on-lid-open
     toggle-msg-notif
+    force-input
   ];
 }
