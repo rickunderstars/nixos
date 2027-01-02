@@ -59,8 +59,7 @@
     graphviz
 
     ####### desk env #######
-    # hyprpicker # niri does not support ext-image-copy-capture-v1, using input as temporary fix
-    inputs.nixpkgs-hyprpicker.legacyPackages.${pkgs.stdenv.hostPlatform.system}.hyprpicker
+    hyprpicker
     papirus-icon-theme
     nautilus
     nautilus-open-any-terminal
