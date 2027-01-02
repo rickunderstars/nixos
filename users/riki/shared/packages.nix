@@ -148,6 +148,7 @@
     signal-desktop
     teams-for-linux
     godot
+    godot_4_7
     gdscript-formatter
     itch
     heroic
