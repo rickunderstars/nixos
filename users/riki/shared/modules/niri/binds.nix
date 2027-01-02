@@ -12,13 +12,9 @@ in
     "Mod+Shift+Slash".show-hotkey-overlay = { };
 
     # overview
-    "Mod+O" = {
+    "Mod" = {
       _props.repeat = false;
-      toggle-overview = { };
-    };
-    "Mod+Z" = {
-      _props.repeat = false;
-      toggle-overview = { };
+      release.toggle-overview = { };
     };
 
     # close window
