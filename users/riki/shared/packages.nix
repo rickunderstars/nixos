@@ -54,7 +54,7 @@
     emoji-picker
     emote
     gifski
-    mediainfo
+    stable.mediainfo
     mkvtoolnix-cli
     graphviz
 
@@ -64,7 +64,6 @@
     papirus-icon-theme
     nautilus
     nautilus-open-any-terminal
-    turtle
     glib
     gsettings-desktop-schemas
     gnome-control-center
@@ -172,7 +171,7 @@
     ente-auth
     bitwarden-desktop
     spotify
-    aseprite
+    stable.aseprite
     discord
     (pkgs.discover-overlay.overridePythonAttrs (old: {
       dependencies = (old.dependencies or [ ]) ++ [
