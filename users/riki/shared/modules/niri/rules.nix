@@ -34,7 +34,12 @@
           };
         }
         { opacity = 0.97; }
-        { block-out-from = "screencast"; }
+        {
+          block-out-from = {
+            _args = [ "screencast" ];
+            _props.kind = "hide";
+          };
+        }
       ];
     }
 
@@ -236,7 +241,12 @@
         { default-column-width.proportion = 0.6; }
         { default-window-height.proportion = 0.6; }
         { opacity = 0.9; }
-        { block-out-from = "screencast"; }
+        {
+          block-out-from = {
+            _args = [ "screencast" ];
+            _props.kind = "hide";
+          };
+        }
       ];
     }
 
@@ -248,7 +258,12 @@
         { match._props.app-id = "(?i)signal"; }
         { match._props.app-id = "(?i)discord"; }
         { default-column-width.proportion = 0.66667; }
-        { block-out-from = "screencast"; }
+        {
+          block-out-from = {
+            _args = [ "screencast" ];
+            _props.kind = "hide";
+          };
+        }
       ];
     }
 
