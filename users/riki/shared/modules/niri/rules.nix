@@ -342,26 +342,13 @@
     {
       window-rule._children = [
         { match._props.app-id = "(?i)windowkill"; }
-        { open-maximized-to-edges = true; }
+        { open-fullscreen = true; }
         {
           background-effect = {
             blur = false;
             xray = true;
           };
         }
-        { geometry-corner-radius = 0; }
-        { clip-to-geometry = false; }
-        {
-          border = {
-            width = 0;
-          };
-        }
-        {
-          focus-ring = {
-            width = 0;
-          };
-        }
-        { draw-border-with-background = false; }
       ];
     }
 

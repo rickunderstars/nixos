@@ -33,6 +33,7 @@
       };
       urgent-color = "#fab387";
     };
+    fullscreen-backdrop-color = "transparent";
     background-color = "transparent";
     insert-hint.gradient._props = {
       from = "#74c7ec";
